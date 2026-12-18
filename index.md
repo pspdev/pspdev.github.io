@@ -55,5 +55,5 @@ If you need help or would like to contribute, don't hesitate to join us on [Disc
 | [![ccleste screenshot](images/ccleste.png)](https://github.com/fjtrujy/ccleste/tree/psp-fixes) |
 {: .text-center }
 
-And so much more!
+Check out the [PSP Homebrew Database](https://pspdev.github.io/homebrew) to find more!
 {: .text-center }
